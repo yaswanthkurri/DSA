@@ -2,7 +2,7 @@
 using namespace std;
 
 int main() {
-    vector<int>v={5,-3,5,5,-3,5};
+    vector<int>v={1, 2, 3, -4, 5};
     int sum=0;
     int maxi=INT_MIN;
     int start=-1;
@@ -18,7 +18,7 @@ ansend=i;
         }
         if(sum<0){
             sum=0;
-        }
+     }
     }
     cout<<maxi;
    // T=O(N)
